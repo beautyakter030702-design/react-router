@@ -1,0 +1,90 @@
+.skills {
+    min-height: 100vh;
+    padding: 80px 10%;
+    background-image: url("/jhf.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* Title */
+.skills-title {
+    font-size: 42px;
+    font-weight: 800;
+    color: #0f172a;
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+/* Grid */
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 26px;
+}
+
+/* Card */
+.skill-card {
+    background: #ffffff;
+    padding: 32px 24px;
+    border-radius: 20px;
+    text-align: center;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+    transition: all 0.3s ease;
+}
+
+.skill-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.12);
+}
+
+/* Icon */
+.skill-icon {
+    width: 64px;
+    height: 64px;
+    margin: 0 auto 18px;
+    border-radius: 50%;
+    background: #e0e7ff;
+    color: #4f46e5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Text */
+.skill-card h3 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #0f172a;
+}
+
+.skill-card p {
+    margin-top: 10px;
+    font-size: 15px;
+    color: #475569;
+    line-height: 1.5;
+}
+
+/* Responsive */
+@media (max-width: 1100px) {
+    .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .skills {
+        padding: 60px 6%;
+    }
+
+    .skills-title {
+        font-size: 32px;
+    }
+
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+}

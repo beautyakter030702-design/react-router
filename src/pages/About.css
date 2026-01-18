@@ -1,0 +1,157 @@
+.about {
+    min-height: 100vh;
+    padding: 80px 10%;
+    font-family: "Segoe UI", sans-serif;
+        background-image: url("/dqejfbl.png");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+  
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* Layout */
+.about-container {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+/* Left side */
+.about-text h2 {
+    font-size: 42px;
+    font-weight: 800;
+    color: #0f172a;
+}
+
+.about-text p {
+    margin: 22px 0 30px;
+    font-size: 18px;
+    color: #475569;
+    line-height: 1.6;
+}
+
+.about-text span {
+    color: #4f46e5;
+    font-weight: 600;
+}
+
+/* Experience card */
+.experience-card {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    max-width: 420px;
+    margin-bottom: 30px;
+}
+
+.experience-card .icon {
+    width: 54px;
+    height: 54px;
+    border-radius: 50%;
+    background: #e0e7ff;
+    color: #4f46e5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.experience-card h4 {
+    font-size: 18px;
+    color: #0f172a;
+}
+
+.experience-card p {
+    font-size: 14px;
+    color: #64748b;
+}
+
+/* Button */
+.cv-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 14px 26px;
+    border-radius: 12px;
+    border: none;
+    background: #4f46e5;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.cv-btn:hover {
+    background: #4338ca;
+    transform: translateY(-2px);
+}
+
+/* Right side stats */
+.about-stats {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+}
+
+.stat-card {
+    background: #ffffff;
+    padding: 35px 20px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-6px);
+}
+
+.stat-card h3 {
+    font-size: 36px;
+    font-weight: 800;
+    color: #4f46e5;
+}
+
+.stat-card p {
+    margin-top: 8px;
+    color: #475569;
+    font-size: 16px;
+}
+
+.stat-card.highlight {
+    background: linear-gradient(120deg, #4f46e5, #6366f1);
+    color: #ffffff;
+}
+
+.stat-card.highlight h3,
+.stat-card.highlight p {
+    color: #ffffff;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .about-container {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .experience-card {
+        margin: 0 auto 30px;
+    }
+
+    .about-stats {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 500px) {
+    .about-stats {
+        grid-template-columns: 1fr;
+    }
+}
